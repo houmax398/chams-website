@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chams – Cookies & Pâtisseries Maison</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background-color: #fff8f5; color: #333; }
+
+    header {
+      background: linear-gradient(135deg, #ffe3e3, #fff0d9);
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .logo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    header h1 { font-size: 2.6rem; color: #c28b2c; }
+    header p { font-size: 1.1rem; color: #555; margin-top: 8px; }
+
+    .cta-buttons {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 26px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .whatsapp { background-color: #25D366; color: white; }
+    .instagram { background-color: #E1306C; color: white; }
+    .btn:hover { transform: translateY(-3px); opacity: 0.9; }
+
+    section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+    .section-title { text-align: center; font-size: 2rem; margin-bottom: 40px; color: #c28b2c; }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: 0.3s ease;
+    }
+
+    .product-card:hover { transform: translateY(-5px); }
+
+    .product-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .product-info { padding: 15px; text-align: center; }
+    .product-info h3 { color: #8b3a3a; margin-bottom: 5px; }
+    .price { color: #c28b2c; font-weight: bold; font-size: 1.1rem; }
+
+    .about { text-align: center; font-size: 1.1rem; line-height: 1.7; color: #555; }
+
+    footer {
+      background: #c28b2c;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔵 YOU CAN CHANGE YOUR LOGO IMAGE BELOW -->
+  <header>
+    <img src="logo.png" alt="Chams Logo" class="logo">
+    
+    <h1>✨ Chams – Cookies & Pâtisseries Maison</h1>
+    <p>💛 Fait avec amour à Manouba, Cité Alwaha</p>
+
+    <div class="cta-buttons">
+      <a class="btn whatsapp" href="https://wa.me/21695086220" target="_blank">Commander sur WhatsApp</a>
+      <a class="btn instagram" href="https://www.instagram.com/chams_factory/" target="_blank">Voir Instagram</a>
+    </div>
+  </header>
+
+  <!-- 🟡 HOW TO ADD PRODUCTS:
+  1- Replace image1.jpg with your photo
+  2- Change the product name
+  3- Change the price
+  4- Copy/paste a product card to add more items
+  -->
+
+  <section>
+    <h2 class="section-title">Nos Délices 🍪</h2>
+    <div class="products">
+
+      <!-- 🍪 PRODUCT 1 -->
+      <div class="product-card">
+        <img src="image1.jpg" alt="Cookies">
+        <div class="product-info">
+          <h3>Cookies Maison</h3>
+          <p class="price">10 DT</p>
+        </div>
+      </div>
+
+      <!-- 🧁 PRODUCT 2 -->
+      <div class="product-card">
+        <img src="image2.jpg" alt="Brownies">
+        <div class="product-info">
+          <h3>Brownies Fondants</h3>
+          <p class="price">12 DT</p>
+        </div>
+      </div>
+
+      <!-- 🎂 PRODUCT 3 -->
+      <div class="product-card">
+        <img src="image3.jpg" alt="Fondant Cake">
+        <div class="product-info">
+          <h3>Gâteau Fondant</h3>
+          <p class="price">Sur commande</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">À Propos</h2>
+    <p class="about">
+      Chams est une pâtisserie maison spécialisée en cookies et desserts artisanaux,
+      faits avec amour à Manouba. Commandes via WhatsApp et Instagram pour une
+      expérience simple, rapide et gourmande.
+    </p>
+  </section>
+
+  <section style="text-align:center;">
+    <h2 class="section-title">Commander Maintenant 💬</h2>
+    <p>📞 WhatsApp : 95 086 220<br>📍 Manouba, Cité Alwaha</p>
+    <div class="cta-buttons" style="margin-top:25px;">
+      <a class="btn whatsapp" href="https://wa.me/21695086220" target="_blank">Commander sur WhatsApp</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Chams Factory – Cookies & Pâtisseries Maison 💛
+  </footer>
+
+</body>
+</html>
